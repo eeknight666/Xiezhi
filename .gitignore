@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Database（含用户 API Key，不上传）
+*.db
+*.db-shm
+*.db-wal
+# 但保留 init_db.py（初始化脚本）
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+.kiro/
+.claude/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup / temp
+*_backup.py
+*.log
+databak/
+
+# Package lock（可选，如果你想让别人用相同版本就保留）
+# frontend/package-lock.json

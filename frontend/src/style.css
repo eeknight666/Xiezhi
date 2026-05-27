@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #20B2AA;
+  --color-primary-light: #5FCFC0;
+  --color-primary-dark: #178B83;
+  --color-secondary: #FFA500;
+  --color-bg: #fdfbf1;
+  --color-bg-card: #ffffff;
+  --color-bg-hover: #f1f5f9;
+  --color-text: #1e293b;
+  --color-text-secondary: #334155;
+  --color-text-muted: #94a3b8;
+  --color-border: #e2e8f0;
+  --color-success: #22c55e;
+  --color-warning: #FFA500;
+  --color-error: #ef4444;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* 呼吸灯动画 */
+@keyframes breathe {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+@keyframes pulse-primary {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(32, 178, 170, 0.4); }
+  50% { box-shadow: 0 0 0 10px rgba(32, 178, 170, 0); }
+}
+
+.animate-breathe {
+  animation: breathe 2s ease-in-out infinite;
+}
+
+.animate-pulse-primary {
+  animation: pulse-primary 2s ease-in-out infinite;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* 卡片样式 */
+.card {
+  @apply bg-white rounded-xl shadow-md border border-slate-200;
+}
+
+.card-hover {
+  @apply card transition-all hover:shadow-lg border-slate-300;
+}
+
+/* 按钮样式 */
+.btn-primary {
+  @apply px-4 py-2 bg-teal-600 hover:bg-teal-500 text-white rounded-lg transition-colors font-medium;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-orange-100 hover:bg-orange-200 text-orange-700 rounded-lg transition-colors font-medium;
+}
+
+.btn-outline {
+  @apply px-4 py-2 border border-teal-600 hover:bg-teal-50 text-teal-700 rounded-lg transition-colors font-medium;
+}
+
+.btn-danger {
+  @apply px-4 py-2 bg-red-600 hover:bg-red-500 text-white rounded-lg transition-colors font-medium;
+}
+
+.btn-success {
+  @apply px-4 py-2 bg-green-600 hover:bg-green-500 text-white rounded-lg transition-colors font-medium;
+}
+
+/* 输入框样式 */
+.input {
+  @apply w-full px-4 py-2 bg-slate-50 border border-slate-300 rounded-lg text-slate-700 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent;
+}
+
+/* 标签样式 */
+.badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.badge-teal {
+  @apply badge bg-teal-100 text-teal-700;
+}
+
+.badge-green {
+  @apply badge bg-green-100 text-green-700;
+}
+
+.badge-red {
+  @apply badge bg-red-100 text-red-700;
+}
+
+.badge-orange {
+  @apply badge bg-orange-100 text-orange-700;
+}
+
+.badge-blue {
+  @apply badge bg-blue-100 text-blue-700;
+}
+
+/* 隐藏滚动条但保持可滚动 */
+.scrollbar-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+/* 讨论区滚动条样式 */
+.discussion-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.discussion-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.discussion-scroll::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 3px;
+}
+.discussion-scroll::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
+
+/* 隐藏select下拉箭头 */
+.select-hide-arrow {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: none;
+}
+.select-hide-arrow::-ms-expand {
+  display: none;
+}
